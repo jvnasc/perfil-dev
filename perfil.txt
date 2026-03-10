@@ -1,0 +1,4 @@
+Nome: João Victor do Nascimento
+Curso: Engenharia de Software
+Linguagens favoritas: Python, Sql
+Objetivo profissional: Criar um software inovador
